@@ -63,6 +63,16 @@ class AhmedSaaid {
 
 <table>
   <tr>
+    <td colspan="2" valign="top">
+      <h3>🛵 Haat</h3>
+      Food & grocery delivery platform made of three apps: customer, store and driver. I designed the architecture shared by all three, led the team, and built the customer app myself.
+      <br/><br/>
+      <code>Riverpod</code> <code>Retrofit</code> <code>Pusher</code> <code>Zego</code>
+      <br/><br/>
+      <a href="https://github.com/ahmedmsaaid/case-studies/blob/main/haat.md">Case study →</a>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>🏠 Qarar</h3>
       Real estate & auction platform with real-time bidding, interactive voting, and Nafath identity verification.
@@ -71,6 +81,7 @@ class AhmedSaaid {
       <br/><br/>
       <a href="https://play.google.com/store/apps/details?id=com.sat.qarar"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white" alt="Google Play"/></a>
       <a href="https://apps.apple.com/eg/app/%D9%82%D8%B1%D8%A7%D8%B1-%D8%B3%D8%A7%D8%AA/id6747779230"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=app-store&logoColor=white" alt="App Store"/></a>
+    <br/><a href="https://github.com/ahmedmsaaid/case-studies/blob/main/qarar.md">Case study →</a>
     </td>
     <td width="50%" valign="top">
       <h3>💇 Style</h3>
@@ -80,17 +91,19 @@ class AhmedSaaid {
       <br/><br/>
       <a href="https://play.google.com/store/apps/details?id=com.nasmatelafia.style"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white" alt="Google Play"/></a>
       <a href="https://apps.apple.com/eg/app/%D8%B3%D8%AA%D8%A7%D9%8A-%D9%84%D9%8A/id6766327981"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=app-store&logoColor=white" alt="App Store"/></a>
+    <br/><a href="https://github.com/ahmedmsaaid/case-studies/blob/main/style.md">Case study →</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>💊 Afiati</h3>
-      Healthcare & pharmacy app with medicine directory, location services, and targeted push notifications.
+      Healthcare platform serving seven user roles — patients, doctors, nurses, physiotherapists, pharmacies, hospitals and labs — from one codebase.
       <br/><br/>
-      <code>Bloc</code> <code>Hive</code> <code>FCM</code> <code>Google Maps</code>
+      <code>Bloc</code> <code>gRPC</code> <code>Firebase</code> <code>Shorebird</code>
       <br/><br/>
       <a href="https://play.google.com/store/apps/details?id=com.health.altromeda"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white" alt="Google Play"/></a>
       <a href="https://apps.apple.com/eg/app/%D8%B9%D8%A7%D9%81%D9%8A%D8%AA%D9%8A/id6762403310"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat-square&logo=app-store&logoColor=white" alt="App Store"/></a>
+    <br/><a href="https://github.com/ahmedmsaaid/case-studies/blob/main/afiati.md">Case study →</a>
     </td>
     <td width="50%" valign="top">
       <h3>🔧 Rashed</h3>
@@ -99,11 +112,23 @@ class AhmedSaaid {
       <code>Bloc</code> <code>Hive</code> <code>Google Maps</code>
       <br/><br/>
       <a href="https://play.google.com/store/apps/details?id=com.rashed.altromeda"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white" alt="Google Play"/></a>
+    <br/><a href="https://github.com/ahmedmsaaid/case-studies/blob/main/rashed.md">Case study →</a>
     </td>
   </tr>
 </table>
 
-<p align="center">👉 More on my <a href="https://flutter-glow-sphere.vercel.app/"><b>portfolio</b></a></p>
+<p align="center">📄 What I did on each: <a href="https://github.com/ahmedmsaaid/case-studies"><b>case studies</b></a> · 👉 More on my <a href="https://flutter-glow-sphere.vercel.app/"><b>portfolio</b></a></p>
+
+<br/>
+
+## 💻 Code You Can Read
+
+Most of my work is in private company repositories. These are public:
+
+- [**thaheen-task**](https://github.com/ahmedmsaaid/thaheen-task) — offline-first LMS, Clean Architecture, 41 tests
+- [**quick_app**](https://github.com/ahmedmsaaid/quick_app) — customer + captain delivery app, built solo
+- [**flutter-architecture-sample**](https://github.com/ahmedmsaaid/flutter-architecture-sample) — how I structure a Flutter app, with tests
+- [**tanseeq_app**](https://github.com/ahmedmsaaid/tanseeq_app) + [**tanseeqBackEnd**](https://github.com/ahmedmsaaid/tanseeqBackEnd) — Flutter app with my own Node/TypeScript API
 
 <br/>
 
